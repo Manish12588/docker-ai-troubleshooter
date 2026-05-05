@@ -1,5 +1,4 @@
-ollama              #Application that can host LLM
 langchain-ollama    #Package that can create AI Agents with Ollama
 langgraph           #Tech behind connecting the LLM and tool
-langchain
-langchain-core
+langchain           #Core agent framework
+langchain-corie     #@tool decorator, AIMessage
